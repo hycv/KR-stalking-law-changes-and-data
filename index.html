@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>스토킹 범죄: 데이터와 관련 법 흐름으로 살펴보는 현황</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="topnav" id="topnav">
+  <a class="nav-logo" href="#hero">
+    <span data-ko="스토킹처벌법 변화의 기록" data-en="Korea Stalking Law · Data">스토킹처벌법 변화의 기록</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#timeline" data-ko="타임라인" data-en="Timeline">타임라인</a></li>
+    <li><a href="#data" data-ko="데이터" data-en="Data">데이터</a></li>
+    <li><a href="#recommendations" data-ko="제언" data-en="Recommendations">제언</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:16px;">
+    <div class="lang-toggle">
+      <button class="lang-btn active" data-lang="ko">한국어</button>
+      <button class="lang-btn" data-lang="en">ENG</button>
+    </div>
+    <button class="nav-ham" id="navHam" aria-label="메뉴">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <h1 class="hero-title fade-in">
+    <span>스토킹 범죄: 데이터와 관련 법 흐름으로 살펴보는 현황</span>
+  </h1>
+  <p class="hero-sub fade-in" style="transition-delay:.1s"
+     data-ko="1999년부터 현재까지, 한국 스토킹처벌법의 변화를 데이터로 추적합니다. 법 개정의 흐름과 그 한계를 시각화하여 제도적 공백을 살펴봅니다."
+     data-en="Tracking Korea's stalking legislation from 1999 to the present. Visualising the arc of legal reform — and the gaps that remain.">
+    1999년부터 현재까지, 한국 스토킹처벌법의 변화를 데이터로 추적합니다. 법 개정의 흐름과 그 한계를 시각화하여 제도적 공백을 살펴봅니다.
+  </p>
+  <div class="hero-scroll">
+    <span data-ko="스크롤" data-en="Scroll">스크롤</span>
+    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+      <path d="M7 2v10M2 8l5 5 5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="tl-section section" id="timeline">
+  <div class="sec-label fade-in" data-ko="입법의 역사" data-en="Legislative History">입법의 역사</div>
+  <h2 class="sec-title fade-in" data-ko="스토킹처벌법의 역사" data-en="A History of Korea's Stalking Law">스토킹처벌법의 역사</h2>
+  <p class="sec-desc fade-in"
+     data-ko="타임라인을 좌우로 드래그하거나 스크롤하세요."
+     data-en="Drag or scroll the timeline.">
+    타임라인을 좌우로 드래그하거나 스크롤하세요.
+  </p>
+
+  <div class="tl-outer" id="tlOuter">
+    <div class="tl-track" id="tlTrack">
+
+      <!-- ─── NODE 1 : 1999 ─── -->
+      <div class="tl-node" id="node1999" data-year="1999">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="1999" data-en="1999">1999</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="1999" data-year-en="1999"
+               data-ko="최초 입법 논의" data-en="First Legislative Proposal">최초 입법 논의</div>
+          <span data-ko="제15대 국회에서 「스토킹 처벌에 관한 특례법(안)」이 처음 발의되었으나 통과되지 못함"
+                data-en="The 15th National Assembly proposed the first stalking bill — it did not pass.">제15대 국회에서 「스토킹 처벌에 관한 특례법(안)」이 처음 발의되었으나 통과되지 못함</span>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR: 22년 후 (long, connects 1999 → 2021) ─── -->
+      <div class="tl-conn" id="conn22">
+        <div class="conn-line" style="width:60px;"></div>
+        <div class="conn-badge" data-ko="22년 후 →" data-en="22 years later →">22년 후 →</div>
+        <div class="conn-line" id="conn22-line" style="width:60px;"></div>
+      </div>
+
+      <!-- ─── NODE 2 : 2021 ─── -->
+      <div class="tl-node has-modal" id="node2021" data-year="2021. 10. 21" data-modal="m2021">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="2021. 10. 21" data-en="Oct. 21, 2021">2021. 10. 21</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="2021. 10. 21" data-year-en="Oct. 21, 2021"
+               data-ko="스토킹처벌법 시행" data-en="Stalking Punishment Act Enacted">스토킹처벌법 시행</div>
+          <span data-ko="스토킹이 독립 범죄로 규정. 최대 징역 3년까지 처벌 가능."
+                data-en="Stalking recognised as an independent crime. Up to 3 years imprisonment.">스토킹이 독립 범죄로 규정. 최대 <strong>징역 3년</strong>까지 처벌 가능.</span>
+          <br><br>
+          <button class="tl-more-btn" data-modal="m2021"
+                  data-ko="법 더 알아보기 ↗" data-en="Learn more ↗">법 더 알아보기 ↗</button>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR ─── -->
+      <div class="tl-conn"><div class="conn-line" style="width:52px;"></div></div>
+
+      <!-- ─── NODE 3 : 2023 Jan ─── -->
+      <div class="tl-node has-modal" data-year="2023. 1. 17" data-modal="m2023a">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="2023. 1. 17" data-en="Jan. 17, 2023">2023. 1. 17</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="2023. 1. 17" data-year-en="Jan. 17, 2023"
+               data-ko="스토킹방지법 제정" data-en="Stalking Prevention Act">스토킹방지법 제정</div>
+          <span data-ko="피해자 보호·지원 체계를 전담하는 별도 법률 신설."
+                data-en="A standalone victim-support law enacted for the first time.">피해자 보호·지원 체계를 전담하는 별도 법률 신설.</span>
+          <br><br>
+          <button class="tl-more-btn" data-modal="m2023a"
+                  data-ko="법 더 알아보기 ↗" data-en="Learn more ↗">법 더 알아보기 ↗</button>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR ─── -->
+      <div class="tl-conn"><div class="conn-line" style="width:52px;"></div></div>
+
+      <!-- ─── NODE 4 : 2023 Jul ─── -->
+      <div class="tl-node has-modal" data-year="2023. 7. 11" data-modal="m2023b">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="2023. 7. 11" data-en="Jul. 11, 2023">2023. 7. 11</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="2023. 7. 11" data-year-en="Jul. 11, 2023"
+               data-ko="스토킹처벌법 전면 개정" data-en="Major Amendment">스토킹처벌법 전면 개정</div>
+          <span data-ko="반의사불벌죄 폐지, 온라인 스토킹 처벌, 제재 전면 강화."
+                data-en="Victim-consent clause abolished. Online stalking criminalised. Sanctions strengthened.">반의사불벌죄 폐지, 온라인 스토킹 처벌, 제재 전면 강화.</span>
+          <br><br>
+          <button class="tl-more-btn" data-modal="m2023b"
+                  data-ko="개정 내용 보기 ↗" data-en="See amendments ↗">개정 내용 보기 ↗</button>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR ─── -->
+      <div class="tl-conn"><div class="conn-line" style="width:52px;"></div></div>
+
+      <!-- ─── NODE 5 : 2024 Jan ─── -->
+      <div class="tl-node has-modal" data-year="2024. 1. 12" data-modal="m2024">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="2024. 1. 12" data-en="Jan. 12, 2024">2024. 1. 12</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="2024. 1. 12" data-year-en="Jan. 12, 2024"
+               data-ko="유예 조항 시행" data-en="Deferred Provisions Take Effect">유예 조항 시행</div>
+          <span data-ko="전자발찌 도입, 잠정조치 최장 9개월, 국선변호사 지원 시행."
+                data-en="Electronic monitoring introduced. Interim orders extended to 9 months. Public defenders available.">전자발찌 도입, 잠정조치 최장 9개월, 국선변호사 지원 시행.</span>
+          <br><br>
+          <button class="tl-more-btn" data-modal="m2024"
+                  data-ko="내용 보기 ↗" data-en="Learn more ↗">내용 보기 ↗</button>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR ─── -->
+      <div class="tl-conn"><div class="conn-line" style="width:52px;"></div></div>
+
+      <!-- ─── NODE 6 : 2024 Jul ─── -->
+      <div class="tl-node" data-year="2024. 7">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="2024. 7" data-en="Jul. 2024">2024. 7</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year-ko="2024. 7" data-year-en="Jul. 2024"
+               data-ko="양형기준 적용" data-en="Sentencing Guidelines Applied">양형기준 적용</div>
+          <span data-ko="대법원 스토킹범죄 양형기준 시행. 일반스토킹 기본 징역 6개월–1년으로 상향."
+                data-en="Supreme Court sentencing guidelines take effect. Baseline raised to 6–12 months.">대법원 스토킹범죄 양형기준 시행. 일반스토킹 기본 <strong>징역 6개월–1년</strong>으로 상향.</span>
+        </div>
+      </div>
+
+      <!-- ─── CONNECTOR ─── -->
+      <div class="tl-conn"><div class="conn-line" style="width:52px;"></div></div>
+
+      <!-- ─── NODE 7 : 논의 중 ─── -->
+      <div class="tl-node pending" data-year="논의 중">
+        <div class="tl-dot"></div>
+        <div class="tl-year" data-ko="논의 중" data-en="Pending">논의 중</div>
+        <div class="tl-card">
+          <div class="tl-card-title" data-year="논의 중"
+               data-ko="피해자보호명령제도" data-en="Victim Protection Order">피해자보호명령제도</div>
+          <span data-ko="피해자가 수사기관을 거치지 않고 법원에 직접 보호를 신청할 수 있는 제도 도입이 국회에서 논의 중."
+                data-en="Bill pending: victims could apply directly to courts for protection orders, bypassing prosecutors.">피해자가 수사기관을 거치지 않고 법원에 직접 보호를 신청할 수 있는 제도 도입이 국회에서 논의 중.</span>
+        </div>
+      </div>
+
+
+
+    </div><!-- /.tl-track -->
+  </div><!-- /.tl-outer -->
+
+  <p class="fade-in" style="text-align:center;font-size:.7rem;color:var(--dim);margin-top:32px;padding:0 40px;"
+     data-ko="김학신, 조정우. (2023). · 홍승희. (2026). · 선은애. (2025). · 성경숙. (2025). · 국회도서관. (2023)."
+     data-en="Kim, H. S., &amp; Cho, J. W. (2023). · Hong, S. (2026). · Seon, E. A. (2025). · Seong, K. (2025). · National Assembly Library. (2023).">
+    김학신, 조정우. (2023). 법학연구, 23(3), 307-333. · 홍승희. (2026). 법이론실무연구, 14(1), 245-276. · 선은애. (2025). 토지공법연구, 109, 335-358. · 성경숙. (2025). 형사정책, 37(2), 235-269. · 국회도서관. (2023). Data &amp; Law, 2023(8).
+  </p>
+</section>
+
+
+<!-- ════ MODALS ════ -->
+
+<!-- m2021 -->
+<div class="modal-overlay" id="m2021" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" data-close="m2021">✕</button>
+    <div class="modal-tag" data-ko="2021년 10월 21일 시행" data-en="In force Oct. 21, 2021">2021년 10월 21일 시행</div>
+    <div class="modal-title" data-ko="스토킹처벌법 제정 — 22년 만의 성과" data-en="Stalking Punishment Act — 22 Years in the Making">스토킹처벌법 제정 — 22년 만의 성과</div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="주요 변화" data-en="Key Changes">주요 변화</div>
+      <div class="modal-item"><span data-ko="스토킹을 경범죄가 아닌<strong>독립된 범죄</strong>로 규정. 단순 스토킹도 <strong>3년 이하 징역</strong>까지 처벌 가능 (기존: 10만 원 이하 벌금)." data-en="Stalking defined as an <strong>independent crime</strong>. Up to <strong>3 years imprisonment</strong> (previously: fine under ₩100,000).">스토킹을 <strong>독립된 범죄</strong>로 규정. 단순 스토킹도 <strong>3년 이하 징역</strong>까지 처벌 가능 (기존: 10만 원 이하 벌금).</span></div>
+      <div class="modal-item"><span data-ko="경찰이 현장에서 즉시 취할 수 있는 <strong>긴급응급조치</strong> 제도 도입 — 접근금지, 통신 차단 등." data-en="Police <strong>emergency measures</strong> introduced — immediate restraining orders, contact bans.">경찰이 현장에서 즉시 취할 수 있는 <strong>긴급응급조치</strong> 제도 도입 — 접근금지, 통신 차단 등.</span></div>
+      <div class="modal-item"><span data-ko="법원 결정을 통한 <strong>잠정조치</strong>(서면경고, 100m 이내 접근금지, 유치장 유치 등) 신설." data-en="Court-ordered <strong>interim measures</strong> introduced (written warning, 100m exclusion zone, detention).">법원 결정을 통한 <strong>잠정조치</strong>(서면경고, 100m 이내 접근금지, 유치장 유치 등) 신설.</span></div>
+      <div class="modal-item"><span data-ko="스토킹범죄 전담 검사·전담 사법경찰관 지정제도 도입." data-en="Dedicated stalking prosecutors and police officers mandated.">스토킹범죄 전담 검사·전담 사법경찰관 지정제도 도입.</span></div>
+    </div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="제정 당시의 한계" data-en="Limitations at Enactment">제정 당시의 한계</div>
+      <div class="modal-warn"><span data-ko="단순 스토킹범죄는 <strong>반의사불벌죄</strong>로 규정 — 피해자가 처벌을 원치 않으면 기소 불가. 이는 가해자가 피해자에게 합의를 종용하는 <strong>2차 가해의 원인</strong>이 되었으며, 법 시행 이후에도 스토킹 피해자 살인사건이 반복 발생하는 요인으로 지적됨." data-en="Simple stalking was classified as an offence <strong>prosecutable only at the victim's explicit request</strong>. This enabled perpetrators to pressure victims into dropping charges, contributing to repeated stalking-related homicides even after enactment.">단순 스토킹범죄는 <strong>반의사불벌죄</strong>로 규정 — 피해자가 처벌을 원치 않으면 기소 불가. 이는 가해자가 피해자에게 합의를 종용하는 <strong>2차 가해의 원인</strong>이 되었으며, 법 시행 이후에도 스토킹 피해자 살인사건이 반복 발생하는 요인으로 지적됨.</span></div>
+    </div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="2021년 이전 상황" data-en="Before 2021">2021년 이전 상황</div>
+      <div class="modal-item"><span data-ko="별도의 스토킹 처벌법 없이 「경범죄처벌법」 제3조 제41호 '지속적 괴롭힘' 조항만 존재." data-en="No dedicated stalking law — only the Minor Offences Act 'persistent harassment' clause.">별도의 스토킹 처벌법 없이 「경범죄처벌법」 제3조 제41호 '지속적 괴롭힘' 조항만 존재.</span></div>
+      <div class="modal-item"><span data-ko="처벌은 10만 원 이하 벌금·구류·과료에 불과해 실질적 예방 효과가 미미했음." data-en="Maximum penalty: fine under ₩100,000 — widely regarded as insufficient deterrence.">처벌은 <strong>10만 원 이하</strong> 벌금·구류·과료에 불과해 실질적 예방 효과가 미미했음.</span></div>
+      <div class="modal-item"><span data-ko="2013–2021년 연간 단속 건수는 300–580건 수준에 그침." data-en="Annual enforcement cases 2013–2021: only 300–580 per year.">2013–2021년 연간 단속 건수는 300–580건 수준에 그침.</span></div>
+    </div>
+    <div class="modal-source"
+         data-ko="김학신, 조정우. (2023). · 성경숙. (2025)."
+         data-en="Kim, H. S., &amp; Cho, J. W. (2023). · Seong, K. (2025).">김학신, 조정우. (2023). 법학연구, 23(3), 307-333. · 성경숙. (2025). 형사정책, 37(2), 235-269.</div>
+  </div>
+</div>
+
+<!-- m2023a -->
+<div class="modal-overlay" id="m2023a" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" data-close="m2023a">✕</button>
+    <div class="modal-tag" data-ko="2023년 1월 17일 제정 · 7월 18일 시행" data-en="Enacted Jan. 17, 2023 · In force Jul. 18, 2023">2023년 1월 17일 제정 · 7월 18일 시행</div>
+    <div class="modal-title" data-ko="스토킹방지법 제정" data-en="Stalking Prevention &amp; Victim Protection Act">스토킹방지법 제정</div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="제정 배경" data-en="Background">제정 배경</div>
+      <div class="modal-item"><span data-ko="기존 스토킹처벌법은 가해자 처벌 중심으로 구성되어 피해자 보호·지원 체계가 미흡하다는 지적이 지속됨." data-en="The existing law focused on prosecution, leaving victim support and welfare largely unaddressed.">기존 스토킹처벌법은 가해자 처벌 중심으로 구성되어 피해자 보호·지원 체계가 미흡하다는 지적이 지속됨.</span></div>
+      <div class="modal-item"><span data-ko="피해자의 신체적·정신적 회복 지원, 주거·취업 지원, 관계기관 협력체계 구축을 위한 별도 법률의 필요성 대두." data-en="Need identified for a standalone law covering recovery support, housing, employment, and inter-agency coordination.">피해자의 신체적·정신적 회복 지원, 주거·취업 지원, 관계기관 협력체계 구축을 위한 별도 법률의 필요성 대두.</span></div>
+    </div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="주요 내용" data-en="Key Provisions">주요 내용</div>
+      <div class="modal-item"><span data-ko="국가·지방자치단체에 스토킹 예방·방지 및 피해자 보호를 위한 법적 의무 부과." data-en="National and local governments given <strong>legal obligations</strong> for stalking prevention and victim protection.">국가·지방자치단체에 스토킹 예방·방지 및 피해자 보호를 위한 <strong>법적 의무</strong> 부과.</span></div>
+      <div class="modal-item"><span data-ko="여성가족부장관이 3년마다 스토킹 실태조사를 실시하고 정책 수립의 기초자료로 활용." data-en="Ministry of Gender Equality required to conduct a <strong>national stalking survey every 3 years</strong>.">여성가족부장관이 <strong>3년마다 스토킹 실태조사</strong>를 실시하고 정책 수립의 기초자료로 활용.</span></div>
+      <div class="modal-item"><span data-ko="국가기관·공공단체는 스토킹 예방 교육 실시 가능 (단, 의무 교육은 아님 — 이후 의무화 필요성 제기됨)." data-en="Public bodies may conduct stalking prevention training (not yet mandatory — debate ongoing).">국가기관·공공단체는 스토킹 예방 교육 실시 가능 (단, 의무 교육은 아님 — 이후 의무화 필요성 제기됨).</span></div>
+      <div class="modal-item"><span data-ko="사건 발생 시 재발방지대책 수립·시행 의무 규정." data-en="Agencies required to develop and implement <strong>recurrence prevention plans</strong> after incidents.">사건 발생 시 <strong>재발방지대책</strong> 수립·시행 의무 규정.</span></div>
+    </div>
+    <div class="modal-source"
+         data-ko="선은애. (2025)."
+         data-en="Seon, E. A. (2025).">선은애. (2025). 토지공법연구, 109, 335-358.</div>
+  </div>
+</div>
+
+<!-- m2023b -->
+<div class="modal-overlay" id="m2023b" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" data-close="m2023b">✕</button>
+    <div class="modal-tag" data-ko="2023년 7월 11일 개정 시행" data-en="Amendment in force Jul. 11, 2023">2023년 7월 11일 개정 시행</div>
+    <div class="modal-title" data-ko="스토킹처벌법 전면 개정" data-en="Major Amendment to the Stalking Punishment Act">스토킹처벌법 전면 개정</div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="핵심 개정 3가지" data-en="Three Core Changes">핵심 개정 3가지</div>
+      <div class="modal-item"><div><span data-ko="<strong>① 반의사불벌죄 폐지</strong>" data-en="<strong>① Victim-consent clause abolished</strong>"><strong>① 반의사불벌죄 폐지</strong></span><br><span data-ko="피해자의 처벌 의사와 관계없이 가해자를 기소할 수 있게 됨. 합의 종용을 통한 2차 가해 방지 목적." data-en="Perpetrators can now be prosecuted regardless of the victim's wishes.">피해자의 처벌 의사와 관계없이 가해자를 기소할 수 있게 됨. 합의 종용을 통한 2차 가해 방지 목적.</span></div></div>
+      <div class="modal-item"><div><span data-ko="<strong>② 온라인 스토킹 처벌 신설</strong>" data-en="<strong>② Online stalking criminalised</strong>"><strong>② 온라인 스토킹 처벌 신설</strong></span><br><span data-ko="피해자 개인정보 유포, SNS 사칭, 정보통신망을 이용한 접근 등 신종 수법이 처벌 대상에 추가." data-en="Doxxing, identity impersonation, and online contact added to the list of criminal acts.">피해자 개인정보 유포, SNS 사칭, 정보통신망을 이용한 접근 등 신종 수법이 처벌 대상에 추가.</span></div></div>
+      <div class="modal-item"><div><span data-ko="<strong>③ 제재 전면 강화</strong>" data-en="<strong>③ Sanctions upgraded to criminal penalties</strong>"><strong>③ 제재 전면 강화</strong></span><br><span data-ko="긴급응급조치 위반 시 처벌을 과태료에서 1년 이하 징역 또는 1천만 원 이하 벌금으로 상향." data-en="Breach of emergency orders upgraded from administrative fine to up to 1 year imprisonment or ₩10M fine.">긴급응급조치 위반 시 처벌을 과태료에서 <strong>1년 이하 징역 또는 1천만 원 이하 벌금</strong>으로 상향.</span></div></div>
+    </div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="그 외 주요 변화" data-en="Other Changes">그 외 주요 변화</div>
+      <div class="modal-item"><span data-ko="긴급응급조치·잠정조치 보호 대상을 피해자 본인에서 동거인·가족까지 확대." data-en="Protection orders extended to cover cohabitants and family members.">긴급응급조치·잠정조치 보호 대상을 피해자 본인에서 <strong>동거인·가족</strong>까지 확대.</span></div>
+      <div class="modal-item"><span data-ko="수사·재판 과정에서 피해자에게 신변안전조치 적용 가능하도록 신설." data-en="Victim safety measures during investigation and trial formalised.">수사·재판 과정에서 피해자에게 <strong>신변안전조치</strong> 적용 가능하도록 신설.</span></div>
+      <div class="modal-item"><span data-ko="피해자 신원·사생활 누설 금지 조항 신설." data-en="Publication of victim identity or private information prohibited.">피해자 신원·사생활 누설 금지 조항 신설.</span></div>
+      <div class="modal-item"><span data-ko="스토킹 피해자에 대한 변호사 선임 특례 도입 (2024.1.12 시행)." data-en="Right to legal counsel for victims introduced (effective 12 Jan 2024).">스토킹 피해자에 대한 <strong>변호사 선임 특례</strong> 도입 (2024.1.12 시행).</span></div>
+    </div>
+    <div class="modal-warn"><span data-ko="개정 이후에도 스토킹범죄 112신고는 2023년 31,824건 → 2024년 31,947건으로 증가세 지속. 잠정조치 위반 건수도 2021년 58건에서 2024년 878건으로 급증함." data-en="Despite the amendments, reports continued to rise: 31,824 in 2023 → 31,947 in 2024. Breaches of interim orders surged from 58 (2021) to 878 (2024).">개정 이후에도 스토킹범죄 112신고는 2023년 31,824건 → 2024년 31,947건으로 증가세 지속. 잠정조치 위반 건수도 2021년 58건에서 2024년 878건으로 급증함.</span></div>
+    <div class="modal-source"
+         data-ko="홍승희. (2026). · 국회도서관. (2023)."
+         data-en="Hong, S. (2026). · National Assembly Library. (2023).">홍승희. (2026). 법이론실무연구, 14(1), 245-276. · 국회도서관. (2023). Data &amp; Law, 2023(8).</div>
+  </div>
+</div>
+
+<!-- m2024 -->
+<div class="modal-overlay" id="m2024" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" data-close="m2024">✕</button>
+    <div class="modal-tag" data-ko="2024년 1월 12일 시행" data-en="In force Jan. 12, 2024">2024년 1월 12일 시행</div>
+    <div class="modal-title" data-ko="유예 조항 시행 — 보호 수단의 실질화" data-en="Deferred Provisions — Protection Made Real">유예 조항 시행 — 보호 수단의 실질화</div>
+    <div class="modal-sec">
+      <div class="modal-sec-title" data-ko="새로 시행된 3가지" data-en="Three New Measures">새로 시행된 3가지</div>
+      <div class="modal-item"><div><span data-ko="<strong>① 위치추적 전자장치(전자발찌) 도입</strong>" data-en="<strong>① Electronic monitoring (ankle tag) introduced</strong>"><strong>① 위치추적 전자장치(전자발찌) 도입</strong></span><br><span data-ko="잠정조치 단계에서 가해자에게 전자발찌 부착 가능. 법무부 위치추적관제센터에서 24시간 실시간 모니터링. 단, 유죄 확정 전 혐의 단계에서 부착하므로 무죄추정원칙·사생활 침해 논란이 지속됨." data-en="Ankle tags can be fitted as an interim measure. 24-hour monitoring. Controversy: tags applied before conviction, raising presumption-of-innocence concerns.">잠정조치 단계에서 가해자에게 전자발찌 부착 가능. 24시간 실시간 모니터링. 단, 유죄 확정 전 혐의 단계에서 부착하므로 <strong>무죄추정원칙·사생활 침해 논란</strong>이 지속됨.</span></div></div>
+      <div class="modal-item"><div><span data-ko="<strong>② 잠정조치 기간 연장</strong>" data-en="<strong>② Interim order duration extended</strong>"><strong>② 잠정조치 기간 연장</strong></span><br><span data-ko="접근금지 및 전자발찌 부착 잠정조치 기간이 기존 최대 2개월에서 최장 9개월(기본 3개월 + 2회 연장)로 확대." data-en="Duration extended from 2 months to up to 9 months (3-month base + two extensions).">기존 최대 2개월에서 <strong>최장 9개월</strong>(기본 3개월 + 2회 연장)로 확대.</span></div></div>
+      <div class="modal-item"><div><span data-ko="<strong>③ 국선변호사 지원</strong>" data-en="<strong>③ Public defender for victims</strong>"><strong>③ 국선변호사 지원</strong></span><br><span data-ko="스토킹 피해자에게 변호사가 없는 경우 검사가 국선변호사를 선정할 수 있는 제도 신설." data-en="Prosecutors may now appoint a public defender for victims who lack legal representation.">피해자에게 변호사가 없는 경우 검사가 <strong>국선변호사를 선정</strong>할 수 있는 제도 신설.</span></div></div>
+    </div>
+    <div class="modal-warn"><span data-ko="전자발찌 운용 주체가 법원(부착 결정) · 경찰(집행) · 법무부(감시)로 3개 기관에 분산되어 기관 간 협력의 실효성에 의문이 제기됨." data-en="Ankle-tag oversight is split across three agencies — courts, police, Ministry of Justice — raising doubts about operational effectiveness.">전자발찌 운용 주체가 법원(부착 결정) · 경찰(집행) · 법무부(감시)로 3개 기관에 분산되어 기관 간 협력의 실효성에 의문이 제기됨.</span></div>
+    <div class="modal-source"
+         data-ko="홍승희. (2026)."
+         data-en="Hong, S. (2026).">홍승희. (2026). 법이론실무연구, 14(1), 245-276.</div>
+  </div>
+</div>
+
+
+
+
+<!-- ════════════════════════════════════════
+     DATA SECTION
+════════════════════════════════════════ -->
+<section class="section" id="data" style="padding:110px 0 120px;">
+  <div class="sec-inner">
+
+    <h2 class="sec-title fade-in" data-ko="데이터가 말하는 것들" data-en="What the Data Tells Us">데이터가 말하는 것들</h2>
+    <p class="sec-desc fade-in"
+       data-ko="스토킹 범죄의 실태와 제도적 공백을 수치로 살펴봅니다."
+       data-en="Examining the reality of stalking crime and the gaps in protection through data.">
+      스토킹 범죄의 실태와 제도적 공백을 수치로 살펴봅니다.
+    </p>
+
+    <!-- CHART GRID: 1+2+3 layout -->
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-bottom:28px;">
+
+      <!-- ── CHART 1: 피해자 성별 ── -->
+      <div class="chart-card fade-in">
+        <div class="chart-card-label" data-ko="피해자 성별 분포 (2024)" data-en="Victim gender distribution (2024)">피해자 성별 분포 (2024)</div>
+        <h3 class="chart-card-title" data-ko="스토킹 피해자는 압도적으로 여성" data-en="The overwhelming majority of stalking victims are women">스토킹 피해자는 압도적으로 여성</h3>
+        <div style="display:flex; align-items:center; gap:28px; margin: 20px 0 16px;">
+          <!-- donut -->
+          <div style="flex-shrink:0; position:relative; width:120px; height:120px;">
+            <canvas id="chartGender" width="120" height="120"></canvas>
+            <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;">
+              <span style="font-family:'Noto Serif KR',serif;font-size:1.3rem;font-weight:700;color:var(--accent);line-height:1;">76.8%</span>
+              <span style="font-size:.65rem;color:var(--muted);margin-top:2px;" data-ko="여성" data-en="Female">여성</span>
+            </div>
+          </div>
+          <!-- legend -->
+          <div style="flex:1;">
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+              <div style="width:12px;height:12px;border-radius:50%;background:#8b6a3e;flex-shrink:0;"></div>
+              <span style="font-size:.82rem;color:var(--text);font-weight:500;" data-ko="여성 피해자" data-en="Female victims">여성 피해자</span>
+              <span style="font-size:.88rem;font-weight:700;color:var(--accent);margin-left:auto;">76.8%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <div style="width:12px;height:12px;border-radius:50%;background:#d4bfa0;flex-shrink:0;"></div>
+              <span style="font-size:.82rem;color:var(--muted);" data-ko="남성 피해자" data-en="Male victims">남성 피해자</span>
+              <span style="font-size:.88rem;color:var(--muted);margin-left:auto;">23.2%</span>
+            </div>
+          </div>
+        </div>
+        <p class="chart-caption" data-ko="스토킹은 젠더 기반 폭력의 대표적 유형으로, 피해자의 4명 중 3명이 여성이다." data-en="Stalking is an archetypal form of gender-based violence: 3 in 4 victims are female.">스토킹은 젠더 기반 폭력의 대표적 유형으로, 피해자의 4명 중 3명이 여성이다.</p>
+        <div class="chart-source"
+             data-ko="성평등가족부. (2025. 12. 29.)."
+             data-en="MOGEF. (December 29, 2025). Key Findings from the 2025 Statistics on Violence Against Women.">성평등가족부. (2025. 12. 29.). '25년 여성폭력통계 주요내용.</div>
+      </div>
+
+      <!-- ── CHART 2: 가해자-피해자 관계 ── -->
+      <div class="chart-card fade-in" style="transition-delay:.08s">
+        <div class="chart-card-label" data-ko="가해자-피해자 관계 (2021.10–2023.7)" data-en="Perpetrator–victim relationship (Oct 2021–Jul 2023)">가해자-피해자 관계 (2021.10–2023.7)</div>
+        <h3 class="chart-card-title" data-ko="스토킹은 대부분 아는 사람으로부터 발생." data-en="Most stalking is committed by someone known to the victim.">스토킹은 대부분 아는 사람으로부터 발생.</h3>
+        <div style="margin:18px 0 14px;">
+          <canvas id="chartRelation" height="190"></canvas>
+        </div>
+        <p class="chart-caption" data-ko="스토킹 범죄의 절반 이상이 전·현 애인 등 친밀한 관계에서 발생한다. 낯선 타인의 위협이 아닌, 친밀한 관계에서 비롯된 구조적 폭력이다." data-en="Over half of stalking cases involve intimate partners or acquaintances — structural violence rooted in close relationships, not random threats from strangers.">스토킹 범죄의 절반 이상이 전·현 애인 등 친밀한 관계에서 발생한다. 낯선 타인의 위협이 아닌, 친밀한 관계에서 비롯된 구조적 폭력이다.</p>
+        <div class="chart-source"
+             data-ko="국회도서관. (2023. 9. 6.)."
+             data-en="National Assembly Library. (September 6, 2023). Stalking Crimes Through Data. Data &amp; Law, 2023(8).">국회도서관. (2023. 9. 6.). 데이터로 보는 스토킹범죄. Data &amp; Law, 2023(8).</div>
+      </div>
+
+    </div><!-- end top row -->
+
+    <!-- ── CHART 3: 112신고 추이 ── -->
+    <div class="chart-card fade-in" style="transition-delay:.14s; margin-bottom:28px;">
+      <div class="chart-card-label" data-ko="연도별 스토킹 112 신고 건수" data-en="Annual 112 stalking reports">연도별 스토킹 112 신고 건수</div>
+      <h3 class="chart-card-title" data-ko="법 시행 이후 신고 건수 폭증 — 그리고 계속 늘어나는 추세" data-en="Reports surged after the law took effect — and keep rising">법 시행 이후 신고 건수 폭증 — 그리고 계속 늘어나는 추세</h3>
+      <div style="margin:20px 0 14px; height:280px;">
+        <canvas id="chartReports"></canvas>
+      </div>
+      <p class="chart-caption" data-ko="스토킹이 명확한 '범죄'로 규정됨에 따라 피해자들이 적극적으로 공권력에 도움을 요청하기 시작했다. 법 시행(2021년 10월) 이후 신고는 매년 증가세를 이어가고 있으며, 이는 잠재적 피해가 수면 위로 올라오고 있다는 신호이기도 하다." data-en="As stalking became clearly defined as a crime, victims began actively seeking help. Reports have risen every year since the law took effect in October 2021 — a signal that previously hidden harm is surfacing.">스토킹이 명확한 '범죄'로 규정됨에 따라 피해자들이 적극적으로 공권력에 도움을 요청하기 시작했다. 법 시행(2021년 10월) 이후 신고는 매년 증가세를 이어가고 있으며, 이는 잠재적 피해가 수면 위로 올라오고 있다는 신호이기도 하다.</p>
+      <div class="chart-source"
+           data-ko="홍승희. (2026). · 김학신, 조정우. (2023). · 경찰청 범죄통계."
+           data-en="Hong, S. (2026). · Kim, H. S., &amp; Cho, J. W. (2023). · National Police Agency crime statistics.">홍승희. (2026). 법이론실무연구, 14(1), 245-276. · 김학신, 조정우. (2023). 법학연구, 23(3), 307-333. · 경찰청 범죄통계.</div>
+    </div>
+
+    <!-- ── CHART 4: 잠정조치 위반 + 분석 ── -->
+    <div class="chart-card fade-in" style="transition-delay:.2s;">
+      <div class="chart-card-label" data-ko="데이터 안의 데이터" data-en="Data within the data">데이터 안의 데이터</div>
+      <h3 class="chart-card-title" data-ko="실효성 있는 잠정조치의 어려움" data-en="The challenge of effective interim protection measures">실효성 있는 잠정조치의 어려움</h3>
+
+      <!-- two columns: chart + 잠정조치 legend -->
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:32px; margin:20px 0 24px; align-items:start;">
+
+        <!-- violation chart -->
+        <div>
+          <p style="font-size:.74rem; color:var(--muted); margin-bottom:10px;" data-ko="잠정조치 2·3호 위반 건수 추이" data-en="Breaches of interim orders (type 2·3) over time">잠정조치 2·3호 위반 건수 추이</p>
+          <div style="height:180px;">
+            <canvas id="chartViolation"></canvas>
+          </div>
+          <p style="font-size:.72rem; color:var(--dim); margin-top:8px;" data-ko="2021년 58건 → 2024년 878건 (15배 급증)" data-en="58 cases (2021) → 878 cases (2024) — a 15-fold surge">2021년 58건 → 2024년 878건 (15배 급증)</p>
+        </div>
+
+        <!-- 잠정조치 호 설명 -->
+        <div>
+          <p style="font-size:.74rem; font-weight:600; color:var(--text); margin-bottom:12px;" data-ko="잠정조치 유형" data-en="Types of interim measures">잠정조치 유형</p>
+          <div class="jm-item">
+            <div class="jm-badge jm-low" data-ko="1호" data-en="Type 1">1호</div>
+            <div>
+              <div class="jm-name" data-ko="서면 경고" data-en="Written warning">서면 경고</div>
+              <div class="jm-desc" data-ko="스토킹 중단에 관한 서면 경고장 발부" data-en="Issuing a written warning to cease stalking">스토킹 중단에 관한 서면 경고장 발부</div>
+            </div>
+          </div>
+          <div class="jm-item">
+            <div class="jm-badge jm-low" data-ko="2호" data-en="Type 2">2호</div>
+            <div>
+              <div class="jm-name" data-ko="100m 접근금지" data-en="100m exclusion zone">100m 접근금지</div>
+              <div class="jm-desc" data-ko="피해자 주거·직장 등 100미터 이내 접근 금지" data-en="Prohibited from approaching within 100m of victim's home or workplace">피해자 주거·직장 등 100미터 이내 접근 금지</div>
+            </div>
+          </div>
+          <div class="jm-item">
+            <div class="jm-badge jm-low" data-ko="3호" data-en="Type 3">3호</div>
+            <div>
+              <div class="jm-name" data-ko="전기통신 접근금지" data-en="Telecommunications ban">전기통신 접근금지</div>
+              <div class="jm-desc" data-ko="전화·문자·SNS 등 일체의 통신 접근 금지" data-en="Banned from all forms of electronic contact">전화·문자·SNS 등 일체의 통신 접근 금지</div>
+            </div>
+          </div>
+          <div class="jm-item">
+            <div class="jm-badge jm-mid" data-ko="3-2호" data-en="Type 3-2">3-2호</div>
+            <div>
+              <div class="jm-name" data-ko="전자발찌 부착" data-en="Electronic ankle tag">전자발찌 부착</div>
+              <div class="jm-desc" data-ko="위치추적 전자장치 부착 — 2024.1.12부터 시행" data-en="Electronic monitoring device — effective from 12 Jan 2024">위치추적 전자장치 부착 — 2024.1.12부터 시행</div>
+            </div>
+          </div>
+          <div class="jm-item">
+            <div class="jm-badge jm-high" data-ko="4호" data-en="Type 4">4호</div>
+            <div>
+              <div class="jm-name" data-ko="유치장·구치소 유치" data-en="Detention in custody">유치장·구치소 유치</div>
+              <div class="jm-desc" data-ko="최대 1개월 구금 — 가장 강력한 신체적 격리 수단" data-en="Detention up to 1 month — the strongest physical separation measure">최대 1개월 구금 — 가장 강력한 신체적 격리 수단</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end grid -->
+
+      <!-- 실효성 분석 박스 -->
+      <div class="analysis-box">
+        <div class="analysis-title" data-ko="왜 잠정조치는 실효성을 갖기 어려운가" data-en="Why interim measures struggle to protect in practice">왜 잠정조치는 실효성을 갖기 어려운가</div>
+
+        <!-- 인용 + 현실 gap -->
+        <div style="background:var(--warn-bg); border:1px solid rgba(212,168,83,.25); border-left:3px solid var(--warn-bdr); border-radius:7px; padding:14px 16px; margin-bottom:18px; font-size:.82rem; color:var(--muted); line-height:1.75;">
+          <span data-ko="성평등가족부 2025년 여성폭력통계에 따르면 경찰의 잠정조치 신청 비율은 2024년 91.1%까지 증가했다. 그러나 2025년 의정부 스토킹 사건과 같이 피해자가 돌이킬 수 없는 피해를 입는 사건이 지속적으로 발생하고 있다. 이는 잠정조치 신청 건수 자체보다, 실제로 얼마나 강력하고 실효성 있는 조치가 집행되는지가 핵심임을 보여준다."
+                data-en="According to the Ministry of Gender Equality &amp; Family's 2025 Women Violence Statistics, police applications for interim measures reached 91.1% in 2024. Yet cases like the 2025 Uijeongbu stalking murder show irreversible harm continuing. The issue is not the volume of applications, but whether the measures applied are strong enough to actually protect victims.">성평등가족부 2025년 여성폭력통계에 따르면 경찰의 잠정조치 신청 비율은 2024년 <strong style="color:#8b5e1a;">91.1%</strong>까지 증가했다. 그러나 2025년 의정부 스토킹 사건과 같이 피해자가 돌이킬 수 없는 피해를 입는 사건이 지속적으로 발생하고 있다. 이는 잠정조치 신청 건수 자체보다, 실제로 얼마나 강력하고 실효성 있는 조치가 집행되는지가 핵심임을 보여준다.</span>
+        </div>
+
+        <div class="analysis-grid">
+
+          <div class="analysis-item">
+            <div class="analysis-num">4.9%<span class="analysis-num-sub"> / 10.7%</span></div>
+            <div class="analysis-item-title" data-ko="강력 조치 신청 비율 (3-2호 / 4호)" data-en="Strong measure application rate (type 3-2 / type 4)">강력 조치 신청 비율 (3-2호 / 4호)</div>
+            <p class="analysis-item-desc" data-ko="대부분의 잠정조치는 서면경고(1호)나 접근금지(2·3호) 등 수위가 낮은 조치 위주로 신청된다. 가해자가 의지를 갖고 접근할 경우 피해자를 실질적으로 보호하기 어렵다." data-en="Most interim measures applied for are low-level: written warnings (type 1) or access bans (types 2–3). When a perpetrator is determined, these cannot realistically protect the victim.">대부분의 잠정조치는 서면경고(1호)나 접근금지(2·3호) 등 수위가 낮은 조치 위주로 신청된다. 가해자가 의지를 갖고 접근할 경우 피해자를 실질적으로 보호하기 어렵다.</p>
+          </div>
+
+          <div class="analysis-item">
+            <div class="analysis-num">49.5%<span class="analysis-num-sub" data-ko=" 기각" data-en=" rejected"> 기각</span></div>
+            <div class="analysis-item-title" data-ko="유치장 유치(4호) 기각률 (경기북부)" data-en="Detention order rejection rate (Gyeonggi North)">유치장 유치(4호) 기각률 (경기북부)</div>
+            <p class="analysis-item-desc" data-ko="수사기관이 위험하다고 판단해 신청하더라도 법원·검찰의 문턱이 높다. 경기북부 기준 전자발찌 인용률 37.5%, 유치장 유치 인용률 49.5% 수준에 불과하다." data-en="Even when officers deem a situation dangerous, courts and prosecutors set a high bar. In Gyeonggi North: only 37.5% of ankle-tag applications and 49.5% of detention applications were approved.">수사기관이 위험하다고 판단해 신청하더라도 법원·검찰의 문턱이 높다. 경기북부 기준 전자발찌 인용률 37.5%, 유치장 유치 인용률 49.5% 수준에 불과하다.</p>
+          </div>
+
+          <div class="analysis-item">
+            <div class="analysis-num" style="font-size:1.3rem;"><span data-ko="예방" data-en="System">예방</span><span class="analysis-num-sub" data-ko=" 체계" data-en=" limits"> 체계</span></div>
+            <div class="analysis-item-title" data-ko="예방적 사법 체계의 한계" data-en="Limits of the preventive justice system">예방적 사법 체계의 한계</div>
+            <p class="analysis-item-desc" data-ko="잠정조치 신청 대비 법원의 인용률이 저조한 상황에서 위반 사례까지 급증하고 있어, 현재의 예방적 사법 체계가 한계를 드러내고 있다고 평가됨." data-en="With court approval rates falling short of applications, and violations surging, the current preventive justice framework is widely assessed as having reached its limits.">잠정조치 신청 대비 법원의 인용률이 저조한 상황에서 위반 사례까지 급증하고 있어, 현재의 예방적 사법 체계가 한계를 드러내고 있다고 평가됨.</p>
+          </div>
+
+          <div class="analysis-item">
+            <div class="analysis-num">15x<span class="analysis-num-sub" data-ko=" 급증" data-en=" surge"> 급증</span></div>
+            <div class="analysis-item-title" data-ko="접근금지 위반 건수 (2021→2024)" data-en="Access ban violations (2021→2024)">접근금지 위반 건수 (2021→2024)</div>
+            <p class="analysis-item-desc" data-ko="잠정조치 2·3호 위반 사례가 2021년 58건에서 2024년 878건으로 급증했다. 위반 시 즉각적인 인신 구속으로 이어지는 비율이 낮아 가해자들이 조치를 가볍게 여기는 결과로 해석된다." data-en="Breaches of access-ban orders surged from 58 (2021) to 878 (2024). The low rate of immediate re-detention for violations means perpetrators have little reason to comply.">잠정조치 2·3호 위반 사례가 2021년 58건에서 2024년 878건으로 급증했다. 위반 시 즉각적인 인신 구속으로 이어지는 비율이 낮아 가해자들이 조치를 가볍게 여기는 결과로 해석된다.</p>
+          </div>
+
+        </div><!-- end analysis-grid -->
+
+        <div class="chart-source" style="margin-top:16px;"
+             data-ko="성평등가족부. (2025. 12. 29.). · 홍승희. (2026). · 허유정. (2026. 3. 20.). · 최재훈, 심민규. (2026. 3. 19.)."
+             data-en="MOGEF. (December 29, 2025). Key Findings from the 2025 Statistics on Violence Against Women. · Hong, S. (2026). · 허유정. (2026. 3. 20.). · 최재훈, 심민규. (2026. 3. 19.).">성평등가족부. (2025. 12. 29.). '25년 여성폭력통계 주요내용. · 홍승희. (2026). 법이론실무연구, 14(1), 245-276. · 허유정. (2026. 3. 20.). 한국일보. · 최재훈, 심민규. (2026. 3. 19.). 연합뉴스.</div>
+      </div><!-- end analysis-box -->
+
+    </div><!-- end chart 4 card -->
+
+  </div><!-- /.sec-inner -->
+</section>
+
+<!-- ════════════════════════════════════════
+     RECOMMENDATIONS SECTION
+════════════════════════════════════════ -->
+<section class="section" id="recommendations" style="padding:110px 0 130px;">
+  <div class="sec-inner">
+
+    <div class="sec-label fade-in" data-ko="연구자들의 제언" data-en="Research-Based Recommendations">연구자들의 제언</div>
+    <h2 class="sec-title fade-in" data-ko="한국의 스토킹 문제, 어떻게 해결할 것인가" data-en="How Can Korea Address Stalking Crime?">한국의 스토킹 문제, 어떻게 해결할 것인가</h2>
+    <p class="sec-desc fade-in"
+       data-ko="학술 논문과 현장 보도를 바탕으로 도출된 제도적 개선 방향입니다."
+       data-en="Directions for systemic reform drawn from academic research and field reporting.">
+      학술 논문과 현장 보도를 바탕으로 도출된 제도적 개선 방향입니다.
+    </p>
+
+    <div class="rec-grid">
+
+      <!-- 1. 입법적 개선 -->
+      <div class="rec-card fade-in">
+        <div class="rec-num">01</div>
+        <div class="rec-title"
+             data-ko="입법적 개선: 처벌 범위 확대와 사각지대 해소"
+             data-en="Legislative reform: Expanding the scope of liability">입법적 개선: 처벌 범위 확대와 사각지대 해소</div>
+        <ul class="rec-items">
+          <li class="rec-item">
+            <div>
+              <strong data-ko="포괄적 구성요건 도입" data-en="General clause ('catch-all') provision">포괄적 구성요건 도입</strong><br>
+              <span data-ko="현재의 '제한적 열거주의' 방식으로는 진화하는 변종 스토킹에 대응하기 어렵다. 독일 형법처럼 '기타 이와 유사한 행위'라는 일반조항을 신설하여 입법 공백을 메워야 한다."
+                    data-en="The current exhaustive list of prohibited acts cannot keep pace with evolving forms of stalking. A general clause — as in German Criminal Code §238 ('comparable acts') — should be introduced to close legislative gaps.">현재의 '제한적 열거주의' 방식으로는 진화하는 변종 스토킹에 대응하기 어렵다. 독일 형법처럼 '기타 이와 유사한 행위'라는 일반조항을 신설하여 입법 공백을 메워야 한다.</span>
+            </div>
+          </li>
+          <li class="rec-item">
+            <div>
+              <strong data-ko="가중처벌 규정 신설" data-en="Aggravated penalties for high-risk cases">가중처벌 규정 신설</strong><br>
+              <span data-ko="미성년자를 대상으로 한 스토킹이나 장기간 지속된 범죄에 대해 더 엄중한 가중처벌 근거를 마련해야 한다."
+                    data-en="Stronger aggravated penalties should be established for stalking targeting minors or continuing over an extended period.">미성년자를 대상으로 한 스토킹이나 장기간 지속된 범죄에 대해 더 엄중한 가중처벌 근거를 마련해야 한다.</span>
+            </div>
+          </li>
+        </ul>
+        <div class="rec-source"
+             data-ko="홍승희. (2026)."
+             data-en="Hong, S. (2026).">홍승희. (2026). 법이론실무연구, 14(1), 245-276.</div>
+      </div>
+
+      <!-- 2. 사법 절차 -->
+      <div class="rec-card fade-in" style="transition-delay:.07s">
+        <div class="rec-num">02</div>
+        <div class="rec-title"
+             data-ko="사법 절차의 실효성 및 신속성 강화"
+             data-en="Faster, more effective judicial procedures">사법 절차의 실효성 및 신속성 강화</div>
+        <ul class="rec-items">
+          <li class="rec-item">
+            <div>
+              <strong data-ko="피해자보호명령제도 도입" data-en="Victim Protection Order system">피해자보호명령제도 도입</strong><br>
+              <span data-ko="피해자가 수사기관을 거치지 않고 직접 법원에 보호 조치를 신청할 수 있는 제도를 도입하여 신속하고 주체적인 대응을 가능케 해야 한다."
+                    data-en="Victims should be able to apply directly to courts for protection orders, bypassing prosecutors — enabling faster, victim-led responses.">피해자가 수사기관을 거치지 않고 직접 법원에 보호 조치를 신청할 수 있는 제도를 도입하여 신속하고 주체적인 대응을 가능케 해야 한다.</span>
+            </div>
+          </li>
+          <li class="rec-item">
+            <div>
+              <strong data-ko="결정 구조 간소화 (3단계 → 2단계)" data-en="Streamlining approval (3-tier → 2-tier)">결정 구조 간소화 (3단계 → 2단계)</strong><br>
+              <span data-ko="경찰-검찰-법원의 3단계 승인 절차에서 발생하는 평균 2일의 시간적 공백을 줄이기 위해, 긴급 시 경찰이 법원에 직접 잠정조치를 신청하는 2단계 모델로 전환해야 한다."
+                    data-en="The current 3-tier approval process (police → prosecutor → court) creates an average 2-day gap. A 2-tier model (police → court) should be adopted for urgent cases.">경찰-검찰-법원의 3단계 승인 절차에서 발생하는 평균 2일의 시간적 공백을 줄이기 위해, 긴급 시 경찰이 법원에 직접 잠정조치를 신청하는 2단계 모델로 전환해야 한다.</span>
+            </div>
+          </li>
+        </ul>
+        <div class="rec-source"
+             data-ko="김학신, 조정우. (2023)."
+             data-en="Kim, H. S., &amp; Cho, J. W. (2023).">김학신, 조정우. (2023). 법학연구, 23(3), 307-333.</div>
+      </div>
+
+      <!-- 3. 기관 간 정보 공유 -->
+      <div class="rec-card fade-in" style="transition-delay:.14s">
+        <div class="rec-num">03</div>
+        <div class="rec-title"
+             data-ko="유관 기관 간 정보 공유 및 협업 체계 구축"
+             data-en="Cross-agency information sharing and coordination">유관 기관 간 정보 공유 및 협업 체계 구축</div>
+        <ul class="rec-items">
+          <li class="rec-item">
+            <div>
+              <strong data-ko="'부처 간 칸막이' 제거" data-en="Breaking down inter-agency silos">'부처 간 칸막이' 제거</strong><br>
+              <span data-ko="전자발찌 정보와 스토킹 신고 이력이 공유되지 않아 발생하는 공백을 막기 위해, 경찰과 법무부(보호관찰소) 간의 실시간 위험 정보 공유 시스템을 구축해야 한다. 남양주 사건은 이 공백의 치명성을 보여주는 사례다."
+                    data-en="A real-time risk information sharing system between police and the Ministry of Justice (probation) must be built. The Namyangju case — where the perpetrator's ankle-tag history and stalking complaints were held in separate, unconnected systems — illustrates the lethal consequences of these silos.">전자발찌 정보와 스토킹 신고 이력이 공유되지 않아 발생하는 공백을 막기 위해, 경찰과 법무부(보호관찰소) 간의 실시간 위험 정보 공유 시스템을 구축해야 한다. 남양주 사건은 이 공백의 치명성을 보여주는 사례다.</span>
+            </div>
+          </li>
+        </ul>
+        <div class="rec-source"
+             data-ko="최재훈, 심민규. (2026. 3. 19.)."
+             data-en="최재훈, 심민규. (2026. 3. 19.).">최재훈, 심민규. (2026. 3. 19.). 작년 보완 약속했지만 또 참사…스토킹 보호 체계 도마에. 연합뉴스.</div>
+      </div>
+
+      <!-- 4. 현장 대응 역량 -->
+      <div class="rec-card fade-in" style="transition-delay:.21s">
+        <div class="rec-num">04</div>
+        <div class="rec-title"
+             data-ko="현장 대응 역량 및 예방 체계 고도화"
+             data-en="Upgrading frontline response and prevention">현장 대응 역량 및 예방 체계 고도화</div>
+        <ul class="rec-items">
+          <li class="rec-item">
+            <div>
+              <strong data-ko="위험성 평가 도구(SASH) 도입" data-en="Adopt the SASH risk assessment tool">위험성 평가 도구(SASH) 도입</strong><br>
+              <span data-ko="네덜란드 사례처럼 전문화된 위험성 평가 도구(SASH)를 활용하여, 현장 경찰관이 주관적 판단이 아닌 객관적 데이터에 근거해 조기 개입할 수 있도록 해야 한다."
+                    data-en="As in the Netherlands, a standardised risk assessment tool (SASH) should be deployed so frontline officers can make early intervention decisions based on objective data, not subjective impressions.">네덜란드 사례처럼 전문화된 위험성 평가 도구(SASH)를 활용하여, 현장 경찰관이 주관적 판단이 아닌 객관적 데이터에 근거해 조기 개입할 수 있도록 해야 한다.</span>
+            </div>
+          </li>
+          <li class="rec-item">
+            <div>
+              <strong data-ko="가해자 중심의 모니터링으로 전환" data-en="Shift to perpetrator-focused monitoring">가해자 중심의 모니터링으로 전환</strong><br>
+              <span data-ko="피해자에게 안부를 묻는 수동적 방식에서 벗어나, 가해자의 동선과 위협 징후를 실시간으로 감시하는 방향으로 전환해야 한다."
+                    data-en="The current model — primarily checking on victims — must shift to proactive real-time surveillance of perpetrators' movements and threat signals.">피해자에게 안부를 묻는 수동적 방식에서 벗어나, 가해자의 동선과 위협 징후를 실시간으로 감시하는 방향으로 전환해야 한다.</span>
+            </div>
+          </li>
+          <li class="rec-item">
+            <div>
+              <strong data-ko="전문 인력 및 교육 강화" data-en="Expand specialist officers and training">전문 인력 및 교육 강화</strong><br>
+              <span data-ko="스토킹 전담 경찰관을 확충하고, 피해자와의 신뢰 관계(라포)를 형성하여 처벌을 주저하는 피해자를 적극적으로 지원할 수 있는 역량을 갖춰야 한다."
+                    data-en="The number of dedicated stalking officers should be increased, and they should be trained to build rapport with victims — including those who hesitate to proceed with prosecution.">스토킹 전담 경찰관을 확충하고, 피해자와의 신뢰 관계(라포)를 형성하여 처벌을 주저하는 피해자를 적극적으로 지원할 수 있는 역량을 갖춰야 한다.</span>
+            </div>
+          </li>
+        </ul>
+        <div class="rec-source"
+             data-ko="성경숙. (2025). · 김학신, 조정우. (2023). · 최재훈, 심민규. (2026. 3. 19.)."
+             data-en="Seong, K. (2025). · Kim, H. S., &amp; Cho, J. W. (2023). · 최재훈, 심민규. (2026. 3. 19.).">성경숙. (2025). 형사정책, 37(2), 235-269. · 김학신, 조정우. (2023). 법학연구, 23(3), 307-333. · 최재훈, 심민규. (2026. 3. 19.). 연합뉴스.</div>
+      </div>
+
+    </div><!-- /.rec-grid -->
+  </div><!-- /.sec-inner -->
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-refs-title" data-ko="참고문헌" data-en="References">참고문헌</div>
+
+  <div id="refs-ko">
+    <p>김학신, 조정우. (2023).</p>
+    <p>홍승희. (2026).</p>
+    <p>선은애. (2025).</p>
+    <p>조제성. (2023).</p>
+    <p>성경숙. (2025).</p>
+    <p>성평등가족부. (2025, 12. 29.).</p>
+    <p>국회도서관. (2023, 9. 6.).</p>
+    <p>허유정. (2026, 3. 20.).</p>
+    <p>최재훈, 심민규. (2026, 3. 19.).</p>
+  </div>
+
+  <div id="refs-en" style="display:none;">
+    <p>Kim, H. S., &amp; Cho, J. W. (2023).</p>
+    <p>Hong, S. (2026).</p>
+    <p>Seon, E. A. (2025).</p>
+    <p>Cho, J. S. (2023).</p>
+    <p>Seong, K. (2025).</p>
+    <p>MOGEF. (December 29, 2025).</p>
+    <p>National Assembly Library. (September 6, 2023).</p>
+    <p>허유정. (March 20, 2026). [단독] 남양주 살인 후 드러난 민낯…스토킹 가해자 전자발찌 신청 5%뿐. <em>한국일보.</em></p>
+    <p>최재훈, 심민규. (March 19, 2026). 작년 보완 약속했지만 또 참사…스토킹 보호 체계 도마에. <em>연합뉴스.</em></p>
+  </div>
+
+  <small
+    data-ko="본 사이트는 학술 연구 목적의 개인 프로젝트로 제작되었습니다."
+    data-en="This site was produced as a personal project for academic research purposes.">본 사이트는 학술 연구 목적의 개인 프로젝트로 제작되었습니다.</small>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
